@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:27:18.463799Z",
+  "generatedAt": "2027-01-01T08:11:34.887000Z",
   "sources": [
     {
       "id": "sigmaindia",
@@ -7,8 +7,8 @@
       "url": "https://sigmaindia.in/product/18-50mm-f2-8-dc-dn-c/",
       "storeType": "Official distributor storefront",
       "status": "OK",
-      "checkedAt": "2027-01-01T00:26:45.967489Z",
-      "lastSuccessAt": "2027-01-01T00:26:48.529879Z",
+      "checkedAt": "2027-01-01T08:10:42.957053Z",
+      "lastSuccessAt": "2027-01-01T08:10:45.623317Z",
       "offers": 1,
       "scope": "Official distributor product-family price; exact mount and mount-specific stock are unconfirmed",
       "message": "Public pages checked; selected products only."
@@ -19,8 +19,8 @@
       "url": "https://fujifilmxindia.com/collections/lenses",
       "storeType": "Authorised online store",
       "status": "OK",
-      "checkedAt": "2027-01-01T00:26:49.648943Z",
-      "lastSuccessAt": "2027-01-01T00:26:49.913484Z",
+      "checkedAt": "2027-01-01T08:10:46.696501Z",
+      "lastSuccessAt": "2027-01-01T08:10:46.987195Z",
       "offers": 1,
       "scope": "Selected Fujifilm X lens from the manufacturer-linked authorised online store",
       "message": "Public pages checked; selected products only."
@@ -31,7 +31,7 @@
       "url": "https://fotocentreindia.com/product/sony-fe-50mm-f1-8-lens-in-mumbai-india/",
       "storeType": "Retailer",
       "status": "RETAINED",
-      "checkedAt": "2027-01-01T00:26:51.272172Z",
+      "checkedAt": "2027-01-01T08:10:48.283731Z",
       "lastSuccessAt": "2026-12-05T14:17:09.521125Z",
       "offers": 7,
       "scope": "Selected Sony, Nikon, Sigma and Tamron lenses; mount variants and backorders stay separate",
@@ -44,8 +44,8 @@
       "url": "https://www.justcanon.in/products/canon-rf-50mm-f-1-8-stm",
       "storeType": "Retailer",
       "status": "OK",
-      "checkedAt": "2027-01-01T00:26:54.950675Z",
-      "lastSuccessAt": "2027-01-01T00:26:55.212335Z",
+      "checkedAt": "2027-01-01T08:10:51.582997Z",
+      "lastSuccessAt": "2027-01-01T08:10:51.821775Z",
       "offers": 1,
       "scope": "Selected new Canon RF lens; direct retail variant checkout",
       "message": "Public pages checked; selected products only."
@@ -56,8 +56,8 @@
       "url": "https://www.cashify.in/buy-refurbished-camera-lens/renewed-sony-fe-2-28-mm",
       "storeType": "Refurbisher",
       "status": "OK",
-      "checkedAt": "2027-01-01T00:26:56.661662Z",
-      "lastSuccessAt": "2027-01-01T00:26:57.680633Z",
+      "checkedAt": "2027-01-01T08:10:53.209255Z",
+      "lastSuccessAt": "2027-01-01T08:10:53.818291Z",
       "offers": 2,
       "scope": "Selected refurbished Sony lens variants; stock and policy differences stay explicit",
       "message": "Public pages checked; selected products only."
@@ -68,8 +68,8 @@
       "url": "https://dacby.com/buy/camera-lens/canon-ef-s-55-250mm-f40-56-is-ii-telephoto-zoom-lens-mIlHbTTZRy89fBz545Su",
       "storeType": "Pre-owned retailer",
       "status": "OK",
-      "checkedAt": "2027-01-01T00:26:58.822737Z",
-      "lastSuccessAt": "2027-01-01T00:26:59.538841Z",
+      "checkedAt": "2027-01-01T08:10:54.902768Z",
+      "lastSuccessAt": "2027-01-01T08:10:55.587868Z",
       "offers": 1,
       "scope": "Selected pre-owned Canon EF-S lens; retail checkout",
       "message": "Public pages checked; selected products only."
@@ -79,12 +79,13 @@
       "name": "Flipkart",
       "url": "https://www.flipkart.com/sony-sel50f18-bc-lens/p/itmf3xjg4jvafmwz",
       "storeType": "Marketplace checkout",
-      "status": "OK",
-      "checkedAt": "2027-01-01T00:27:00.550090Z",
+      "status": "RETAINED",
+      "checkedAt": "2027-01-01T08:10:56.594858Z",
       "lastSuccessAt": "2027-01-01T00:27:01.633344Z",
       "offers": 1,
       "scope": "Selected new Sony E 50mm OSS listing; merchant and delivery depend on checkout",
-      "message": "Public pages checked; selected products only."
+      "message": "Refresh failed; previous observations retain their original timestamps.",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "srishti",
@@ -92,8 +93,8 @@
       "url": "https://www.srishtidigilife.co.in/products/sony-fe-50mm-f-1-8-lens",
       "storeType": "Retailer",
       "status": "OK",
-      "checkedAt": "2027-01-01T00:27:02.724637Z",
-      "lastSuccessAt": "2027-01-01T00:27:03.356270Z",
+      "checkedAt": "2027-01-01T08:10:56.624473Z",
+      "lastSuccessAt": "2027-01-01T08:10:57.270684Z",
       "offers": 1,
       "scope": "Selected new Sony FE 50mm listing",
       "message": "Public pages checked; selected products only."
@@ -103,24 +104,26 @@
       "name": "Pooja Electronics",
       "url": "https://poojaelectronics.in/product/sony-50mm-f1-8-lens-online-buy-mumbai-india/",
       "storeType": "Retailer",
-      "status": "OK",
-      "checkedAt": "2027-01-01T00:27:04.633689Z",
+      "status": "RETAINED",
+      "checkedAt": "2027-01-01T08:10:58.498803Z",
       "lastSuccessAt": "2027-01-01T00:27:06.553785Z",
       "offers": 1,
       "scope": "Selected new Sony FE 50mm listing",
-      "message": "Public pages checked; selected products only."
+      "message": "Refresh failed; previous observations retain their original timestamps.",
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "id": "amazon",
       "name": "Amazon India",
       "url": "https://www.amazon.in/s?k=sony+50mm+f1.8+lens",
       "storeType": "Marketplace checkout",
-      "status": "OK",
-      "checkedAt": "2027-01-01T00:27:09.613919Z",
+      "status": "RETAINED",
+      "checkedAt": "2027-01-01T08:11:28.535734Z",
       "lastSuccessAt": "2027-01-01T00:27:10.708788Z",
       "offers": 3,
       "scope": "Selected new Sony/Sigma listings; marketplace seller and checkout price may change",
-      "message": "Public pages checked; selected products only."
+      "message": "Refresh failed; previous observations retain their original timestamps.",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "rk",
@@ -128,8 +131,8 @@
       "url": "https://www.rkdeals.co.in/product-page/sony-fe-50mm-f-1-8-prime-lens-for-sony-e-mount-full-frame-cameras",
       "storeType": "Used-gear dealer",
       "status": "OK",
-      "checkedAt": "2027-01-01T00:27:11.845436Z",
-      "lastSuccessAt": "2027-01-01T00:27:11.922994Z",
+      "checkedAt": "2027-01-01T08:11:28.695349Z",
+      "lastSuccessAt": "2027-01-01T08:11:28.761053Z",
       "offers": 1,
       "scope": "Selected used Sony lens product pages",
       "message": "Public pages checked; selected products only."
@@ -140,8 +143,8 @@
       "url": "https://cameraclub.in/pages/lens",
       "storeType": "Retailer",
       "status": "OK",
-      "checkedAt": "2027-01-01T00:27:12.996913Z",
-      "lastSuccessAt": "2027-01-01T00:27:16.521809Z",
+      "checkedAt": "2027-01-01T08:11:29.804447Z",
+      "lastSuccessAt": "2027-01-01T08:11:33.438339Z",
       "offers": 9,
       "scope": "Selected Sony products and separately priced condition variants",
       "message": "Public pages checked; selected products only."
@@ -152,7 +155,7 @@
       "url": "https://shopatsc.com/collections/camera-lenses",
       "storeType": "Brand storefront",
       "status": "RETAINED",
-      "checkedAt": "2027-01-01T00:27:17.588101Z",
+      "checkedAt": "2027-01-01T08:11:34.481048Z",
       "lastSuccessAt": "2026-11-30T15:19:56.305373Z",
       "offers": 3,
       "scope": "Selected new Sony lenses; reference prices include sold-out products",
@@ -188,7 +191,7 @@
       "shippingPaise": null,
       "availability": "UNKNOWN",
       "sourceUrl": "https://sigmaindia.in/product/18-50mm-f2-8-dc-dn-c/",
-      "observedAt": "2027-01-01T00:26:48.529879Z",
+      "observedAt": "2027-01-01T08:10:45.623317Z",
       "demo": false,
       "listingType": "NEW",
       "listingDetails": {
@@ -233,7 +236,7 @@
       "shippingPaise": 0,
       "availability": "IN_STOCK",
       "sourceUrl": "https://fujifilmxindia.com/products/fujifilm-xc35mmf2?variant=50861329645863",
-      "observedAt": "2027-01-01T00:26:49.913484Z",
+      "observedAt": "2027-01-01T08:10:46.987195Z",
       "demo": false,
       "listingType": "NEW",
       "listingDetails": {
@@ -851,7 +854,7 @@
       "shippingPaise": null,
       "availability": "IN_STOCK",
       "sourceUrl": "https://www.justcanon.in/products/canon-rf-50mm-f-1-8-stm?variant=42715101790426",
-      "observedAt": "2027-01-01T00:26:55.212335Z",
+      "observedAt": "2027-01-01T08:10:51.821775Z",
       "demo": false,
       "listingType": "NEW",
       "listingDetails": {
@@ -902,7 +905,7 @@
       "shippingPaise": null,
       "availability": "OUT_OF_STOCK",
       "sourceUrl": "https://www.cashify.in/buy-refurbished-camera-lens/renewed-sony-fe-2-28-mm/233825",
-      "observedAt": "2027-01-01T00:26:57.680633Z",
+      "observedAt": "2027-01-01T08:10:53.818291Z",
       "demo": false,
       "listingType": "REFURBISHED",
       "listingDetails": {
@@ -976,7 +979,7 @@
       "shippingPaise": null,
       "availability": "OUT_OF_STOCK",
       "sourceUrl": "https://www.cashify.in/buy-refurbished-camera-lens/renewed-sony-fe-2-28-mm/223874",
-      "observedAt": "2027-01-01T00:26:57.680633Z",
+      "observedAt": "2027-01-01T08:10:53.818291Z",
       "demo": false,
       "listingType": "REFURBISHED",
       "productRating": {
@@ -1044,7 +1047,7 @@
       "shippingPaise": 0,
       "availability": "IN_STOCK",
       "sourceUrl": "https://dacby.com/buy/camera-lens/canon-ef-s-55-250mm-f40-56-is-ii-telephoto-zoom-lens-mIlHbTTZRy89fBz545Su",
-      "observedAt": "2027-01-01T00:26:59.538841Z",
+      "observedAt": "2027-01-01T08:10:55.587868Z",
       "demo": false,
       "listingType": "USED",
       "productRating": {
@@ -1174,7 +1177,7 @@
       "shippingPaise": null,
       "availability": "IN_STOCK",
       "sourceUrl": "https://www.srishtidigilife.co.in/products/sony-fe-50mm-f-1-8-lens?variant=45574307971385",
-      "observedAt": "2027-01-01T00:27:03.356270Z",
+      "observedAt": "2027-01-01T08:10:57.270684Z",
       "demo": false,
       "listingType": "NEW",
       "listingDetails": {
@@ -1444,7 +1447,7 @@
       "shippingPaise": null,
       "availability": "IN_STOCK",
       "sourceUrl": "https://www.rkdeals.co.in/product-page/sony-fe-50mm-f-1-8-prime-lens-for-sony-e-mount-full-frame-cameras",
-      "observedAt": "2027-01-01T00:27:11.922994Z",
+      "observedAt": "2027-01-01T08:11:28.761053Z",
       "demo": false,
       "listingType": "USED",
       "listingDetails": {
@@ -1489,7 +1492,7 @@
       "shippingPaise": null,
       "availability": "OUT_OF_STOCK",
       "sourceUrl": "https://cameraclub.in/products/used-i-sony-e-mount-fe-50mm-f1-8-full-frame-lens?variant=53101927924019",
-      "observedAt": "2027-01-01T00:27:13.429087Z",
+      "observedAt": "2027-01-01T08:11:30.353977Z",
       "demo": false,
       "listingType": "USED",
       "listingDetails": {
@@ -1527,7 +1530,7 @@
       "shippingPaise": null,
       "availability": "OUT_OF_STOCK",
       "sourceUrl": "https://cameraclub.in/products/used-i-sony-e-mount-fe-50mm-f1-8-full-frame-lens?variant=52713196323123",
-      "observedAt": "2027-01-01T00:27:13.429087Z",
+      "observedAt": "2027-01-01T08:11:30.353977Z",
       "demo": false,
       "listingType": "USED",
       "listingDetails": {
@@ -1561,11 +1564,11 @@
       "warrantyMonths": null,
       "warrantyDetails": null,
       "returnDays": null,
-      "pricePaise": 1147125,
+      "pricePaise": 1249900,
       "shippingPaise": null,
-      "availability": "OUT_OF_STOCK",
+      "availability": "IN_STOCK",
       "sourceUrl": "https://cameraclub.in/products/used-i-sony-e-mount-fe-50mm-f1-8-full-frame-lens?variant=53101927956787",
-      "observedAt": "2027-01-01T00:27:13.429087Z",
+      "observedAt": "2027-01-01T08:11:30.353977Z",
       "demo": false,
       "listingType": "USED",
       "listingDetails": {
@@ -1603,7 +1606,7 @@
       "shippingPaise": null,
       "availability": "OUT_OF_STOCK",
       "sourceUrl": "https://cameraclub.in/products/used-i-sony-e-mount-fe-50mm-f1-8-full-frame-lens?variant=53101927989555",
-      "observedAt": "2027-01-01T00:27:13.429087Z",
+      "observedAt": "2027-01-01T08:11:30.353977Z",
       "demo": false,
       "listingType": "USED",
       "listingDetails": {
@@ -1641,7 +1644,7 @@
       "shippingPaise": null,
       "availability": "OUT_OF_STOCK",
       "sourceUrl": "https://cameraclub.in/products/pre-owned-sony-sel24105g-fe-24-105-mm-f4-g-oss-e-mount-lens?variant=53099040440627",
-      "observedAt": "2027-01-01T00:27:15.007378Z",
+      "observedAt": "2027-01-01T08:11:31.951667Z",
       "demo": false,
       "listingType": "USED",
       "listingDetails": {
@@ -1679,7 +1682,7 @@
       "shippingPaise": null,
       "availability": "OUT_OF_STOCK",
       "sourceUrl": "https://cameraclub.in/products/pre-owned-sony-sel24105g-fe-24-105-mm-f4-g-oss-e-mount-lens?variant=52343316775219",
-      "observedAt": "2027-01-01T00:27:15.007378Z",
+      "observedAt": "2027-01-01T08:11:31.951667Z",
       "demo": false,
       "listingType": "USED",
       "listingDetails": {
@@ -1717,7 +1720,7 @@
       "shippingPaise": null,
       "availability": "OUT_OF_STOCK",
       "sourceUrl": "https://cameraclub.in/products/pre-owned-sony-sel24105g-fe-24-105-mm-f4-g-oss-e-mount-lens?variant=53099040473395",
-      "observedAt": "2027-01-01T00:27:15.007378Z",
+      "observedAt": "2027-01-01T08:11:31.951667Z",
       "demo": false,
       "listingType": "USED",
       "listingDetails": {
@@ -1755,7 +1758,7 @@
       "shippingPaise": null,
       "availability": "OUT_OF_STOCK",
       "sourceUrl": "https://cameraclub.in/products/pre-owned-sony-sel24105g-fe-24-105-mm-f4-g-oss-e-mount-lens?variant=53099040506163",
-      "observedAt": "2027-01-01T00:27:15.007378Z",
+      "observedAt": "2027-01-01T08:11:31.951667Z",
       "demo": false,
       "listingType": "USED",
       "listingDetails": {
@@ -1793,7 +1796,7 @@
       "shippingPaise": null,
       "availability": "IN_STOCK",
       "sourceUrl": "https://cameraclub.in/products/sony-vario-tessar-t-fe-24-70mm-f4-za-oss-lens?variant=53709555958067",
-      "observedAt": "2027-01-01T00:27:16.521809Z",
+      "observedAt": "2027-01-01T08:11:33.438339Z",
       "demo": false,
       "listingType": "NEW",
       "listingDetails": {
